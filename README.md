@@ -1,17 +1,102 @@
-# study_nest
+# 📚 Study Nest – Flutter Todo App
 
-A new Flutter project.
+Study Nest is a Flutter-based Todo application designed to help students and users organize their daily tasks, manage their schedules, and stay productive. It provides a simple and user-friendly interface for managing tasks and keeping track of daily activities.
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
+- ➕ Add new tasks
+- ✏️ Edit existing tasks
+- 🗑️ Delete tasks
+- ✅ Mark tasks as completed
+- 📋 View and manage your todo list
+- 🎨 Clean and user-friendly UI
+- 📱 Responsive mobile interface
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Technologies Used
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- **Flutter** – Cross-platform UI development
+- **Dart** – Programming language
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📸 Screenshots
+
+_Add screenshots of your application here._
+
+```text
+screenshots/
+├── home_screen.png
+├── add_task_screen.png
+└── task_list_screen.png
+```
+
+## 🚀 Getting Started
+
+Follow these steps to run the project locally.
+
+### Prerequisites
+
+- Flutter SDK installed
+- Dart SDK
+- Android Studio or VS Code
+- Git
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Zainab090/study_nest_flutter_app
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd study-nest-flutter-app
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   flutter pub get
+   ```
+
+4. Run the application:
+
+   ```bash
+   flutter run
+   ```
+
+## 📂 Project Structure
+
+```text
+lib/
+├── main.dart
+├── models/
+├── screens/
+├── widgets/
+└── ...
+```
+
+## 🎯 Purpose
+
+The main goal of Study Nest is to make task management easier for students by providing a convenient way to organize daily activities, track completed tasks, and maintain productivity.
+
+## 🔮 Future Improvements
+
+- Task reminders and notifications
+- Due dates and priorities
+- Task categories
+- Local data persistence
+- Dark mode support
+
+## 🤝 Contributing
+
+Contributions, suggestions, and feedback are welcome!
+
+1. Fork the repository.
+2. Create a new branch.
+3. Make your changes.
+4. Submit a pull request.
+
+## 📄 License
+
+This project is open-source
